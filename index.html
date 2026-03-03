@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta name="google-site-verification" content="hG5tq_ppE9PvNpacY1Y4hzQzEDrip9DjSCbtYZ3Pu1A" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio de Florent LABROUSSE-LHUISSIER, étudiant en BUT informatique spécialisé en réseaux et cybersécurité">
+    <title>Florent LABROUSSE-LHUISSIER - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // Appliquer automatiquement le thème du système
+        (function () {
+            const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
+</head>
+
+<body>
+    <!-- Canvas de fond pixel art -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Navigation sticky -->
+    <header class="nav-header">
+        <nav class="nav-container">
+            <a href="#hero" class="nav-logo"></a>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link active">Accueil</a></li>
+                <li><a href="#about" class="nav-link">À propos</a></li>
+                <li><a href="#timeline" class="nav-link">Parcours</a></li>
+                <li><a href="#competences" class="nav-link">Compétences</a></li>
+                <li><a href="#projects" class="nav-link">Projets</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" aria-label="Menu mobile">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Overlay menu mobile -->
+    <div class="mobile-menu-overlay">
+        <button class="mobile-menu-close" aria-label="Fermer menu">&times;</button>
+        <nav class="mobile-nav">
+            <a href="#hero" class="mobile-nav-link">Accueil</a>
+            <a href="#about" class="mobile-nav-link">À propos</a>
+            <a href="#timeline" class="mobile-nav-link">Parcours</a>
+            <a href="#competences" class="mobile-nav-link">Compétences</a>
+            <a href="#projects" class="mobile-nav-link">Projets</a>
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-image-wrapper">
+                    <img src="img/pp2.jpg" alt="Florent LABROUSSE-LHUISSIER" class="hero-image">
+                </div>
+                <h1 class="hero-name">
+                    <span class="hero-name-text">Florent</span>
+                    <span class="hero-name-text">LABROUSSE-LHUISSIER</span>
+                </h1>
+                <p class="hero-subtitle" id="typed-text"></p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">Voir mes projets</a>
+                    <a href="#contact" class="btn btn-secondary">Me contacter</a>
+                    <a href="curriculum vitae.pdf" class="btn btn-accent" target="_blank" rel="noopener noreferrer">
+                        Télécharger CV
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <h2 class="section-title">À propos</h2>
+                <div class="about-content">
+                    <p class="about-text">
+                        Doté d’un tempérament curieux depuis le lycée, un intérêt marqué s’est progressivement développé
+                        pour de nombreux domaines gravitant autour des technologies.<br>
+                        Le parcours suivi au baccalauréat technologique a permis la découverte de l’électronique et des
+                        principes fondamentaux de l’ingénierie, éveillant un attrait durable pour les systèmes
+                        techniques et leur fonctionnement.<br><br>
+                        Actuellement en BUT Informatique, l’objectif est d’acquérir une base solide dans le monde du
+                        numérique. Désormais en deuxième année, le choix du parcours D.A.C.S (Déploiement d’Applications
+                        Communicantes et Sécurisées) s’inscrit dans une volonté d’évoluer au plus près du bas niveau
+                        informatique, tout en ouvrant des perspectives dans les domaines des réseaux et de la
+                        cybersécurité.<br><br>
+                        Par ailleurs, une passion de longue date pour la cartographie s’est affirmée. Celle-ci trouve
+                        une cohérence naturelle avec le parcours informatique, la cartographie moderne reposant
+                        largement sur la géoinformatique, le traitement des données et, plus récemment, sur des
+                        technologies de pointe telles que le <a href="https://fr.wikipedia.org/wiki/Lidar"
+                            target="_blank">LiDAR</a>.
+
+
+                    </p>
+                    <p class="about-text">
+                        Ce portfolio a pour vocation de retracer mon parcours académique et de présenter l'ensemble de
+                        mes projets,
+                        reflétant à la fois mes compétences techniques, mon engagement et ma volonté constante
+                        d'apprendre et
+                        d'innover.
+                    </p>
+                </div>
+
+                <h2 class="section-title">Outils maîtrisés</h2>
+
+                <div class="skills-carousel">
+                    <div class="skills-track">
+                        <div class="skill-item">
+                            <img src="img/logo/logo java.svg" alt="Java">
+                            <span>Java</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="img/logo/logo html.png" alt="HTML">
+                            <span>HTML</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="img/logo/logo css.svg" alt="CSS">
+                            <span>CSS</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="img/logo/logo js.png" alt="JavaScript">
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="img/logo/logo php.png" alt="PHP">
+                            <span>PHP</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="img/logo/logo python.png" alt="Python">
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="img/logo/logo c.png" alt="C">
+                            <span>C</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="img/logo/logo as.png" alt="Android Studio">
+                            <span>Android Studio</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="img/logo/logo bash.png" alt="Bash">
+                            <span>Bash</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="img/logo/logo git.png" alt="Git">
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="img/logo/logo docker.png" alt="Docker">
+                            <span>Docker</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="img/logo/logo vmware.svg" alt="VMware">
+                            <span>VMware</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="img/logo/logo mysql.png" alt="MySQL">
+                            <span>MySQL</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="img/logo/logo oracle.png" alt="Oracle">
+                            <span>Oracle Database<br>PL/SQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section id="timeline" class="section timeline-section">
+            <div class="container-narrow">
+                <h2 class="section-title">Parcours</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Bachelor Universitaire de Technologie (BUT) Informatique</h3>
+                            <span class="timeline-date">2024 – Aujourd'hui</span>
+                            <p>
+                                IUT de Montpellier, parcours D.A.C.S (Déploiement d'applications communicantes et
+                                sécurisées).
+                                Spécialisation en réseaux, cybersécurité et développement.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Baccalauréat – Lycée Jean Mermoz</h3>
+                            <span class="timeline-date">2021 - 2024</span>
+                            <p>Baccalauréat mention bien.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Stage d'observation – PROBY</h3>
+                            <span class="timeline-date">Avril 2020</span>
+                            <p>Découverte du fonctionnement du service informatique de l'entreprise PROBY.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Competences Section -->
+        <section id="competences" class="section competences-section">
+            <div class="container">
+                <h2 class="section-title">Compétences</h2>
+
+                <div class="competences-tabs">
+                    <button class="tab-btn active" data-tab="but">Compétences BUT</button>
+                    <button class="tab-btn" data-tab="tech">Compétences Techniques</button>
+                </div>
+
+                <!-- Panneau BUT -->
+                <div class="tab-panel active" id="tab-but">
+                    <div class="bento-grid">
+
+                        <div class="competence-card bento-wide" data-competence="realiser">
+                            <div class="gauge" data-percent="70">
+                                <svg viewBox="0 0 120 120">
+                                    <circle class="gauge-bg" cx="60" cy="60" r="52" />
+                                    <circle class="gauge-fill" cx="60" cy="60" r="52" />
+                                </svg>
+                                <span class="gauge-text">0%</span>
+                            </div>
+                            <div class="competence-info">
+                                <h3>Réaliser</h3>
+                                <p>Développer — c'est-à-dire concevoir, coder, tester et intégrer — une solution informatique pour un client. Cette compétence couvre tout le cycle de développement, de l'analyse du besoin à la livraison d'une application fonctionnelle.</p>
+                                <div class="competence-tags">
+                                    <span class="comptag">POO</span>
+                                    <span class="comptag">Algorithmes</span>
+                                    <span class="comptag">Tests</span>
+                                    <span class="comptag">IHM</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="competence-card" data-competence="optimiser">
+                            <div class="gauge" data-percent="55">
+                                <svg viewBox="0 0 120 120">
+                                    <circle class="gauge-bg" cx="60" cy="60" r="52" />
+                                    <circle class="gauge-fill" cx="60" cy="60" r="52" />
+                                </svg>
+                                <span class="gauge-text">0%</span>
+                            </div>
+                            <div class="competence-info">
+                                <h3>Optimiser</h3>
+                                <p>Proposer des applications informatiques optimisées en fonction de critères spécifiques : temps d'exécution, précision, consommation de ressources.</p>
+                                <div class="competence-tags">
+                                    <span class="comptag">Complexité</span>
+                                    <span class="comptag">Structures de données</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="competence-card" data-competence="administrer">
+                            <div class="gauge" data-percent="65">
+                                <svg viewBox="0 0 120 120">
+                                    <circle class="gauge-bg" cx="60" cy="60" r="52" />
+                                    <circle class="gauge-fill" cx="60" cy="60" r="52" />
+                                </svg>
+                                <span class="gauge-text">0%</span>
+                            </div>
+                            <div class="competence-info">
+                                <h3>Administrer</h3>
+                                <p>Installer, configurer et maintenir des systèmes informatiques et des réseaux, en assurant leur disponibilité, leur sécurité et leurs performances.</p>
+                                <div class="competence-tags">
+                                    <span class="comptag">Réseaux</span>
+                                    <span class="comptag">Sécurité</span>
+                                    <span class="comptag">Systèmes</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="competence-card bento-wide" data-competence="gerer">
+                            <div class="gauge" data-percent="60">
+                                <svg viewBox="0 0 120 120">
+                                    <circle class="gauge-bg" cx="60" cy="60" r="52" />
+                                    <circle class="gauge-fill" cx="60" cy="60" r="52" />
+                                </svg>
+                                <span class="gauge-text">0%</span>
+                            </div>
+                            <div class="competence-info">
+                                <h3>Gérer</h3>
+                                <p>Concevoir et gérer des données de l'information : bases de données relationnelles, requêtes SQL, modélisation, tout en garantissant l'intégrité et la cohérence des données.</p>
+                                <div class="competence-tags">
+                                    <span class="comptag">SQL</span>
+                                    <span class="comptag">Modélisation</span>
+                                    <span class="comptag">PL/SQL</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="competence-card" data-competence="conduire">
+                            <div class="gauge" data-percent="50">
+                                <svg viewBox="0 0 120 120">
+                                    <circle class="gauge-bg" cx="60" cy="60" r="52" />
+                                    <circle class="gauge-fill" cx="60" cy="60" r="52" />
+                                </svg>
+                                <span class="gauge-text">0%</span>
+                            </div>
+                            <div class="competence-info">
+                                <h3>Conduire</h3>
+                                <p>Satisfaire les besoins des utilisateurs au regard de la chaîne de valeur du client, en s'appuyant sur des méthodes de gestion de projet et d'analyse des besoins.</p>
+                                <div class="competence-tags">
+                                    <span class="comptag">Gestion de projet</span>
+                                    <span class="comptag">Agilité</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="competence-card" data-competence="collaborer">
+                            <div class="gauge" data-percent="75">
+                                <svg viewBox="0 0 120 120">
+                                    <circle class="gauge-bg" cx="60" cy="60" r="52" />
+                                    <circle class="gauge-fill" cx="60" cy="60" r="52" />
+                                </svg>
+                                <span class="gauge-text">0%</span>
+                            </div>
+                            <div class="competence-info">
+                                <h3>Collaborer</h3>
+                                <p>Travailler dans une équipe informatique en utilisant des outils collaboratifs, en communiquant efficacement et en s'adaptant aux différents interlocuteurs.</p>
+                                <div class="competence-tags">
+                                    <span class="comptag">Git</span>
+                                    <span class="comptag">Communication</span>
+                                    <span class="comptag">Travail d'équipe</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Panneau Techniques -->
+                <div class="tab-panel" id="tab-tech">
+                    <div class="bento-grid">
+
+                        <div class="competence-card bento-wide" data-competence="java">
+                            <div class="gauge" data-percent="65">
+                                <svg viewBox="0 0 120 120">
+                                    <circle class="gauge-bg" cx="60" cy="60" r="52" />
+                                    <circle class="gauge-fill" cx="60" cy="60" r="52" />
+                                </svg>
+                                <span class="gauge-text">0%</span>
+                            </div>
+                            <div class="competence-info">
+                                <h3>Java</h3>
+                                <p>Langage principal de la formation BUT. Utilisé pour le développement d'applications complètes avec JavaFX, la programmation orientée objet, les design patterns et la création d'interfaces graphiques.</p>
+                                <div class="competence-tags">
+                                    <span class="comptag">JavaFX</span>
+                                    <span class="comptag">POO</span>
+                                    <span class="comptag">Design Patterns</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="competence-card" data-competence="python">
+                            <div class="gauge" data-percent="75">
+                                <svg viewBox="0 0 120 120">
+                                    <circle class="gauge-bg" cx="60" cy="60" r="52" />
+                                    <circle class="gauge-fill" cx="60" cy="60" r="52" />
+                                </svg>
+                                <span class="gauge-text">0%</span>
+                            </div>
+                            <div class="competence-info">
+                                <h3>Python</h3>
+                                <p>Utilisé dans mes projets personnels, notamment pour le traitement de données géospatiales et la visualisation 3D avec des bibliothèques comme PyVista.</p>
+                                <div class="competence-tags">
+                                    <span class="comptag">PyVista</span>
+                                    <span class="comptag">Data</span>
+                                    <span class="comptag">Scripting</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="competence-card" data-competence="sql">
+                            <div class="gauge" data-percent="60">
+                                <svg viewBox="0 0 120 120">
+                                    <circle class="gauge-bg" cx="60" cy="60" r="52" />
+                                    <circle class="gauge-fill" cx="60" cy="60" r="52" />
+                                </svg>
+                                <span class="gauge-text">0%</span>
+                            </div>
+                            <div class="competence-info">
+                                <h3>SQL</h3>
+                                <p>Conception et interrogation de bases de données relationnelles avec MySQL et Oracle. Maîtrise des requêtes complexes, jointures et procédures stockées PL/SQL.</p>
+                                <div class="competence-tags">
+                                    <span class="comptag">MySQL</span>
+                                    <span class="comptag">Oracle</span>
+                                    <span class="comptag">PL/SQL</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="competence-card bento-wide" data-competence="htmlcss">
+                            <div class="gauge" data-percent="80">
+                                <svg viewBox="0 0 120 120">
+                                    <circle class="gauge-bg" cx="60" cy="60" r="52" />
+                                    <circle class="gauge-fill" cx="60" cy="60" r="52" />
+                                </svg>
+                                <span class="gauge-text">0%</span>
+                            </div>
+                            <div class="competence-info">
+                                <h3>HTML / CSS</h3>
+                                <p>Création de sites web responsives et modernes. Ce portfolio en est un exemple concret : glassmorphism, animations CSS, grilles flexibles et design adaptatif mobile-first.</p>
+                                <div class="competence-tags">
+                                    <span class="comptag">Responsive</span>
+                                    <span class="comptag">Flexbox / Grid</span>
+                                    <span class="comptag">Animations</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="competence-card" data-competence="javascript">
+                            <div class="gauge" data-percent="55">
+                                <svg viewBox="0 0 120 120">
+                                    <circle class="gauge-bg" cx="60" cy="60" r="52" />
+                                    <circle class="gauge-fill" cx="60" cy="60" r="52" />
+                                </svg>
+                                <span class="gauge-text">0%</span>
+                            </div>
+                            <div class="competence-info">
+                                <h3>JavaScript</h3>
+                                <p>Interactivité web, manipulation du DOM, animations et développement d'extensions navigateur lors de la Nuit de l'Info.</p>
+                                <div class="competence-tags">
+                                    <span class="comptag">DOM</span>
+                                    <span class="comptag">Canvas</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="competence-card" data-competence="docker">
+                            <div class="gauge" data-percent="45">
+                                <svg viewBox="0 0 120 120">
+                                    <circle class="gauge-bg" cx="60" cy="60" r="52" />
+                                    <circle class="gauge-fill" cx="60" cy="60" r="52" />
+                                </svg>
+                                <span class="gauge-text">0%</span>
+                            </div>
+                            <div class="competence-info">
+                                <h3>Docker</h3>
+                                <p>Conteneurisation d'applications, création de Dockerfiles et orchestration de services avec Docker Compose.</p>
+                                <div class="competence-tags">
+                                    <span class="comptag">Containers</span>
+                                    <span class="comptag">Compose</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="competence-card" data-competence="git">
+                            <div class="gauge" data-percent="70">
+                                <svg viewBox="0 0 120 120">
+                                    <circle class="gauge-bg" cx="60" cy="60" r="52" />
+                                    <circle class="gauge-fill" cx="60" cy="60" r="52" />
+                                </svg>
+                                <span class="gauge-text">0%</span>
+                            </div>
+                            <div class="competence-info">
+                                <h3>Git</h3>
+                                <p>Gestion de versions, travail collaboratif avec branches, merge requests et workflows Git utilisés dans tous mes projets.</p>
+                                <div class="competence-tags">
+                                    <span class="comptag">GitHub</span>
+                                    <span class="comptag">Branches</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="competence-card" data-competence="bash">
+                            <div class="gauge" data-percent="60">
+                                <svg viewBox="0 0 120 120">
+                                    <circle class="gauge-bg" cx="60" cy="60" r="52" />
+                                    <circle class="gauge-fill" cx="60" cy="60" r="52" />
+                                </svg>
+                                <span class="gauge-text">0%</span>
+                            </div>
+                            <div class="competence-info">
+                                <h3>Bash</h3>
+                                <p>Scripting shell pour l'automatisation de tâches, la gestion de serveurs Linux et l'administration système.</p>
+                                <div class="competence-tags">
+                                    <span class="comptag">Linux</span>
+                                    <span class="comptag">Automatisation</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <h2 class="section-title">Projets</h2>
+
+                <div class="projects-grid">
+
+                    <!-- Projet 1: Geospatial Vector Extrusion -->
+                    <div class="project-card" data-project-id="villes3d">
+                        <div class="project-header">
+                            <h3>Geospatial Vector Extrusion</h3>
+                            <span class="project-date">Janvier 2026</span>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag tag-personal">Projet personnel</span>
+                            <span class="tag tag-competence">Réaliser</span>
+                            <span class="tag tag-competence">Python</span>
+                        </div>
+                        <div class="project-tech">
+                            <img src="img/logo/logo python.png" alt="Python" title="Python">
+                        </div>
+                        <button class="project-expand-btn">En savoir plus</button>
+                    </div>
+
+                    <!-- Projet 2: Enchères -->
+                    <div class="project-card" data-project-id="encheres">
+                        <div class="project-header">
+                            <h3>Plateforme de vente aux enchères communicantes et sécurisées</h3>
+                            <span class="project-date">Deuxième semestre 2025</span>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag tag-academic">Projet académique</span>
+                            <span class="tag tag-competence">Réaliser</span>
+                            <span class="tag tag-competence">Gérer</span>
+                            <span class="tag tag-competence">Java</span>
+                            <span class="tag tag-competence">SQL</span>
+                        </div>
+                        <div class="project-tech">
+                            <img src="img/logo/logo java.svg" alt="Java" title="Java">
+                        </div>
+                        <button class="project-expand-btn">En savoir plus</button>
+                    </div>
+
+                    <!-- Projet 3: Nuit de l'Info -->
+                    <div class="project-card" data-project-id="ndi">
+                        <div class="project-header">
+                            <h3>Nuit de l'Info - 2 éditions</h3>
+                            <span class="project-date">2024 & 2025</span>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag tag-personal">Projet personnel</span>
+                            <span class="tag tag-competence">Réaliser</span>
+                            <span class="tag tag-competence">Collaborer</span>
+                            <span class="tag tag-competence">HTML / CSS</span>
+                            <span class="tag tag-competence">JavaScript</span>
+                        </div>
+                        <div class="project-tech">
+                            <img src="img/logo/logo html.png" alt="HTML" title="HTML">
+                            <img src="img/logo/logo css.svg" alt="CSS" title="CSS">
+                            <img src="img/logo/logo js.png" alt="JavaScript" title="JavaScript">
+                        </div>
+                        <button class="project-expand-btn">En savoir plus</button>
+                    </div>
+
+
+                    <!-- Projet 4: MEUH encoding -->
+                    <div class="project-card" data-project-id="meuh">
+                        <div class="project-header">
+                            <h3>meuh encoding</h3>
+                            <span class="project-date">Mars 2025</span>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag tag-personal">Projet personnel</span>
+                            <span class="tag tag-competence">Réaliser</span>
+                            <span class="tag tag-competence">Optimiser</span>
+                            <span class="tag tag-competence">Java</span>
+                        </div>
+                        <div class="project-tech">
+                            <img src="img/logo/logo java.svg" alt="Java" title="Java">
+                        </div>
+                        <button class="project-expand-btn">En savoir plus</button>
+                    </div>
+
+                    <!-- Projet 5: Pokémon TCG -->
+                    <div class="project-card" data-project-id="pokemon">
+                        <div class="project-header">
+                            <h3>Jeu de cartes Pokémon TCG</h3>
+                            <span class="project-date">Avril 2025</span>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag tag-academic">Projet académique</span>
+                            <span class="tag tag-competence">Réaliser</span>
+                            <span class="tag tag-competence">Conduire</span>
+                            <span class="tag tag-competence">Java</span>
+                        </div>
+                        <div class="project-tech">
+                            <img src="img/logo/logo java.svg" alt="Java" title="Java">
+                        </div>
+                        <button class="project-expand-btn">En savoir plus</button>
+                    </div>
+
+                    <!-- Projet 6: Jules César -->
+                    <div class="project-card" data-project-id="cesar">
+                        <div class="project-header">
+                            <h3>Chiffrement Jules César</h3>
+                            <span class="project-date">Octobre 2024</span>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag tag-personal">Projet personnel</span>
+                            <span class="tag tag-competence">Réaliser</span>
+                            <span class="tag tag-competence">Optimiser</span>
+                            <span class="tag tag-competence">Java</span>
+                        </div>
+                        <div class="project-tech">
+                            <img src="img/logo/logo java.svg" alt="Java" title="Java">
+                        </div>
+                        <button class="project-expand-btn">En savoir plus</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container-narrow">
+                <h2 class="section-title">Contact</h2>
+                <div class="contact-card">
+                    <div class="contact-info">
+                        <div class="contact-item" onclick="openContactModal('email')">
+                            <span class="contact-icon">📧</span>
+                            <span>Email</span>
+                        </div>
+                        <div class="contact-item" onclick="openContactModal('location')">
+                            <span class="contact-icon">📍</span>
+                            <span>Localisation</span>
+                        </div>
+                        <div class="contact-item" onclick="openContactModal('linkedin')">
+                            <img src="img/logo/logo linkedin.png" alt="LinkedIn" class="contact-icon-img">
+                            <span>LinkedIn</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modal Contact Email -->
+        <div class="contact-modal" id="emailModal">
+            <div class="contact-modal-overlay" onclick="closeContactModal('email')"></div>
+            <div class="contact-modal-content">
+                <button class="contact-modal-close" onclick="closeContactModal('email')">&times;</button>
+                <h3>📧 Email</h3>
+                <p class="contact-modal-value">flabrousselhuissier.um@gmail.com</p>
+                <div class="contact-modal-actions">
+                    <a href="mailto:flabrousselhuissier.um@gmail.com" class="btn btn-primary">Envoyer un email</a>
+                    <button class="btn btn-outline"
+                        onclick="copyToClipboard('flabrousselhuissier.um@gmail.com', this)">Copier l'adresse</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal Contact Localisation -->
+        <div class="contact-modal" id="locationModal">
+            <div class="contact-modal-overlay" onclick="closeContactModal('location')"></div>
+            <div class="contact-modal-content contact-modal-map">
+                <button class="contact-modal-close" onclick="closeContactModal('location')">&times;</button>
+                <h3>📍 Localisation</h3>
+                <p class="contact-modal-value">34070 Montpellier, France</p>
+                <div class="map-container">
+                    <iframe
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=3.8077%2C43.5777%2C3.9277%2C43.6377&layer=mapnik&marker=43.6077%2C3.8677"
+                        width="100%" height="300" style="border:0; border-radius: 12px;" allowfullscreen=""
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal Contact LinkedIn -->
+        <div class="contact-modal" id="linkedinModal">
+            <div class="contact-modal-overlay" onclick="closeContactModal('linkedin')"></div>
+            <div class="contact-modal-content">
+                <button class="contact-modal-close" onclick="closeContactModal('linkedin')">&times;</button>
+                <img src="img/logo/logo linkedin.png" alt="linkedin" class="contact-icone-img">
+                <p class="contact-modal-value">florent-l-l</p>
+                <div class="contact-modal-actions">
+                    <a href="https://www.linkedin.com/in/florent-l-l/" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-primary">Aller sur LinkedIn</a>
+                    <button class="btn btn-outline"
+                        onclick="copyToClipboard('https://www.linkedin.com/in/florent-l-l/', this)">Copier le
+                        lien</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Florent LABROUSSE-LHUISSIER - Tous droits réservés</p>
+    </footer>
+
+    <!-- Vue pleine page pour les projets -->
+    <div class="project-view" id="projectView">
+        <div class="project-view-content" id="projectViewContent">
+            <!-- Contenu dynamique -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
